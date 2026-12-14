@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LTXVStatNormLatent`　·　菜单 `Lightricks/latents`
 
-```mermaid
-flowchart LR
-    N["LTXV Stat Norm Latent"]
-    A["latents · LATENT<br/>target_mean · FLOAT<br/>target_std · FLOAT<br/>percentile · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Stat Norm Latent · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,17 +39,7 @@ flowchart LR
 
 工作流标识 `LTXVDilateVideoMask`　·　菜单 `Lightricks/mask_operations`
 
-```mermaid
-flowchart LR
-    N["LTXV Dilate Video Mask"]
-    A["spatial_radius · INT<br/>temporal_radius · INT"] -->|必填| N
-    B["mask · MASK<br/>image_as_mask · IMAGE"] -->|可选| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Dilate Video Mask · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,15 +55,7 @@ flowchart LR
 
 工作流标识 `LTXVPreprocessMasks`　·　菜单 `Lightricks/mask_operations`
 
-```mermaid
-flowchart LR
-    N["LTXV Preprocess Masks"]
-    A["masks · MASK<br/>vae · VAE<br/>invert_input_masks · BOOLEAN<br/>ignore_first_mask · BOOLEAN<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Preprocess Masks · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,15 +76,7 @@ flowchart LR
 
 工作流标识 `LTXVDrawTracks`　·　菜单 `Lightricks/motion_tracking`
 
-```mermaid
-flowchart LR
-    N["LTX Draw Sparse Tracks"]
-    A["tracks · STRING<br/>width · INT<br/>height · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTX Draw Sparse Tracks · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +91,7 @@ flowchart LR
 
 工作流标识 `LTXVSparseTrackEditor`　·　菜单 `Lightricks/motion_tracking`
 
-```mermaid
-flowchart LR
-    N["LTX Sparse Track Editor"]
-    A["image · IMAGE<br/>points_store · STRING<br/>coordinates · STRING<br/>points_to_sample · INT"] -->|必填| N
-    N -->|输出| Z["tracks · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTX Sparse Track Editor · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +109,7 @@ flowchart LR
 
 工作流标识 `LTXVLaplacianPyramidBlend`　·　菜单 `Lightricks/utility`
 
-```mermaid
-flowchart LR
-    N["LTX Laplacian Pyramid Blend"]
-    A["image_a · IMAGE<br/>image_b · IMAGE<br/>mask · MASK<br/>trim_to_shortest · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTX Laplacian Pyramid Blend · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,15 +126,7 @@ flowchart LR
 
 工作流标识 `GemmaAPITextEncode`　·　菜单 `api node/text/Lightricks`
 
-```mermaid
-flowchart LR
-    N["Gemma API Text Encode"]
-    A["api_key · STRING<br/>prompt · STRING<br/>enhance_prompt · BOOLEAN<br/>ckpt_name · COMBO"] -->|必填| N
-    N -->|输出| Z["conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Gemma API Text Encode · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +142,7 @@ flowchart LR
 
 工作流标识 `LTXVAddGuideAdvanced`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTXV Add Guide Advanced"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Add Guide Advanced · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,17 +167,7 @@ flowchart LR
 
 工作流标识 `LTXVAddGuideAdvancedAttention`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTXV Add Guide Advanced Attention"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 8 项"] -->|必填| N
-    B["attention_mask · MASK"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Add Guide Advanced Attention · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,15 +194,7 @@ flowchart LR
 
 工作流标识 `LTXVImgToVideoAdvanced`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTXV Img To Video Advanced"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>image · IMAGE<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Img To Video Advanced · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

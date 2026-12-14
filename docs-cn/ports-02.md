@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LTXICLoRALoaderModelOnly`　·　菜单 `Lightricks/IC-LoRA`
 
-```mermaid
-flowchart LR
-    N["IC-LoRA Loader Model Only"]
-    A["model · MODEL<br/>lora_name · COMBO<br/>strength_model · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>latent_downscale_factor · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 IC-LoRA Loader Model Only · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `LTXVSetAudioRefTokens`　·　菜单 `Lightricks/IC-LoRA`
 
-```mermaid
-flowchart LR
-    N["Set Audio Ref Tokens"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>audio_latent · LATENT"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>frozen_audio · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Set Audio Ref Tokens · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,13 +54,7 @@ flowchart LR
 
 工作流标识 `LTXVAudioOnlyEmptyVideoLatent`　·　菜单 `Lightricks/audio`
 
-```mermaid
-flowchart LR
-    N["LTXV Audio Only Empty Video Latent"]
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Audio Only Empty Video Latent · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +66,7 @@ flowchart LR
 
 工作流标识 `LTXVAudioOnlyModel`　·　菜单 `Lightricks/audio`
 
-```mermaid
-flowchart LR
-    N["LTXV Audio Only Model"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Audio Only Model · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +79,7 @@ flowchart LR
 
 工作流标识 `LTXVInpaintPreprocess`　·　菜单 `Lightricks/image_processing`
 
-```mermaid
-flowchart LR
-    N["LTXV Inpaint Preprocess"]
-    A["images · IMAGE<br/>mask · MASK"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Inpaint Preprocess · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -131,17 +93,7 @@ flowchart LR
 
 工作流标识 `LinearOverlapLatentTransition`　·　菜单 `Lightricks/latent`
 
-```mermaid
-flowchart LR
-    N["Linear transition with overlap"]
-    A["samples1 · LATENT<br/>samples2 · LATENT<br/>overlap · INT"] -->|必填| N
-    B["axis · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Linear transition with overlap · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,17 +109,7 @@ flowchart LR
 
 工作流标识 `LTXVLinearOverlapLatentTransition`　·　菜单 `Lightricks/latent`
 
-```mermaid
-flowchart LR
-    N["LTXV Linear Overlap Latent Transition"]
-    A["samples1 · LATENT<br/>samples2 · LATENT<br/>overlap · INT"] -->|必填| N
-    B["axis · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Linear Overlap Latent Transition · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -183,17 +125,7 @@ flowchart LR
 
 工作流标识 `LTXVAdainLatent`　·　菜单 `Lightricks/latents`
 
-```mermaid
-flowchart LR
-    N["LTXV Adain Latent"]
-    A["latents · LATENT<br/>reference · LATENT<br/>factor · FLOAT"] -->|必填| N
-    B["per_frame · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Adain Latent · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,17 +141,7 @@ flowchart LR
 
 工作流标识 `LTXVPerStepAdainPatcher`　·　菜单 `Lightricks/latents`
 
-```mermaid
-flowchart LR
-    N["LTXV Per Step Adain Patcher"]
-    A["model · MODEL<br/>factors · STRING<br/>reference · LATENT"] -->|必填| N
-    B["per_frame · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Per Step Adain Patcher · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,15 +157,7 @@ flowchart LR
 
 工作流标识 `LTXVPerStepStatNormPatcher`　·　菜单 `Lightricks/latents`
 
-```mermaid
-flowchart LR
-    N["LTXV Per Step Stat Norm Patcher"]
-    A["model · MODEL<br/>factors · STRING<br/>target_mean · FLOAT<br/>target_std · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Per Step Stat Norm Patcher · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

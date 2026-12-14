@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)
 
@@ -14,15 +14,7 @@
 
 工作流标识 `ImageToCPU`　·　菜单 `utility`
 
-```mermaid
-flowchart LR
-    N["Image to CPU"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Image to CPU · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -35,15 +27,7 @@ flowchart LR
 
 工作流标识 `LTXVNormalizingSampler`　·　菜单 `utility`
 
-```mermaid
-flowchart LR
-    N["LTXV Normalizing Sampler"]
-    A["noise · NOISE<br/>guider · GUIDER<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["denoised_output · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Normalizing Sampler · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -62,17 +46,7 @@ flowchart LR
 
 工作流标识 `LTXVSetAudioVideoMaskByTime`　·　菜单 `utility`
 
-```mermaid
-flowchart LR
-    N["LTXV Set Audio Video Mask By Time"]
-    A["av_latent · LATENT<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>model · MODEL<br/>另有 10 项"] -->|必填| N
-    B["spatial_mask · MASK"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>av_latent · LATENT<br/>video_latent_blend_coefficients · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Set Audio Video Mask By Time · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

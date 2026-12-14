@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LTXVQ8LoraModelLoader`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXVQ8Lora Model Loader"]
-    A["model · MODEL<br/>lora_name · COMBO<br/>strength_model · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXVQ8Lora Model Loader · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `MultimodalGuider`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["Multimodal Guider"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>parameters · GUIDER_PARAMETERS<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Multimodal Guider · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `Set VAE Decoder Noise`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["Set VAE Decoder Noise"]
-    A["vae · VAE<br/>timestep · FLOAT<br/>scale · FLOAT<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Set VAE Decoder Noise · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +69,7 @@ flowchart LR
 
 工作流标识 `STGAdvancedPresets`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["STG Advanced Presets"]
-    A["preset · COMBO"] -->|必填| N
-    N -->|输出| Z["STG_ADVANCED_PRESET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 STG Advanced Presets · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +82,7 @@ flowchart LR
 
 工作流标识 `STGGuider`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["STG Guider"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>cfg · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 STG Guider · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,17 +100,7 @@ flowchart LR
 
 工作流标识 `STGGuiderAdvanced`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["STG Guider Advanced"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>skip_steps_sigma_threshold · FLOAT<br/>另有 6 项"] -->|必填| N
-    B["preset · STG_ADVANCED_PRESET<br/>apply_apg · BOOLEAN<br/>apg_cfg_scale · FLOAT<br/>eta · FLOAT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 STG Guider Advanced · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +127,7 @@ flowchart LR
 
 工作流标识 `STGGuiderNode`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["STG Guider Node"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>cfg · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 STG Guider Node · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +145,7 @@ flowchart LR
 
 工作流标识 `AddLatentGuide`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["Add LTX Latent Guide"]
-    A["model · MODEL<br/>latent · LATENT<br/>image_latent · LATENT<br/>index · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Add LTX Latent Guide · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +163,7 @@ flowchart LR
 
 工作流标识 `LTXAttentionBank`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Attention Bank"]
-    A["save_steps · INT<br/>blocks · STRING"] -->|必填| N
-    N -->|输出| Z["ATTN_BANK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Attention Bank · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,15 +177,7 @@ flowchart LR
 
 工作流标识 `LTXAttentioOverride`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Attn Block Override"]
-    A["blocks · STRING"] -->|必填| N
-    N -->|输出| Z["LTX_BLOCKS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Attn Block Override · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

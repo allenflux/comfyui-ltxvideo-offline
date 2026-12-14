@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LTXVImgToVideoConditionOnly`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["LTXV Img To Video Condition Only"]
-    A["vae · VAE<br/>image · IMAGE<br/>latent · LATENT<br/>strength · FLOAT"] -->|必填| N
-    B["bypass · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Img To Video Condition Only · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +38,7 @@ flowchart LR
 
 工作流标识 `LTXPrepareAttnInjections`　·　菜单 `fluxtapoz`
 
-```mermaid
-flowchart LR
-    N["LTX Prepare Attn Injection"]
-    A["latent · LATENT<br/>attn_bank · ATTN_BANK<br/>query · BOOLEAN<br/>key · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    B["blocks · LTX_BLOCKS"] -->|可选| N
-    N -->|输出| Z["LATENT<br/>ATTN_INJ"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Prepare Attn Injection · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -78,15 +58,7 @@ flowchart LR
 
 工作流标识 `LTXVSpatioTemporalTiledVAEDecode`　·　菜单 `latent`
 
-```mermaid
-flowchart LR
-    N["LTXV Spatio Temporal Tiled VAE Decode"]
-    A["vae · VAE<br/>latents · LATENT<br/>spatial_tiles · INT<br/>spatial_overlap · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Spatio Temporal Tiled VAE Decode · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,17 +79,7 @@ flowchart LR
 
 工作流标识 `LTXVTiledVAEDecode`　·　菜单 `latent`
 
-```mermaid
-flowchart LR
-    N["LTXV Tiled VAE Decode"]
-    A["vae · VAE<br/>latents · LATENT<br/>horizontal_tiles · INT<br/>vertical_tiles · INT<br/>另有 2 项"] -->|必填| N
-    B["working_device · COMBO<br/>working_dtype · COMBO"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Tiled VAE Decode · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -137,15 +99,7 @@ flowchart LR
 
 工作流标识 `LTXVAddLatents`　·　菜单 `latent/video`
 
-```mermaid
-flowchart LR
-    N["LTXV Add Latents"]
-    A["latents1 · LATENT<br/>latents2 · LATENT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Add Latents · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -159,15 +113,7 @@ flowchart LR
 
 工作流标识 `LTXVDilateLatent`　·　菜单 `latent/video`
 
-```mermaid
-flowchart LR
-    N["LTXV Dilate Latent"]
-    A["latent · LATENT<br/>horizontal_scale · INT<br/>vertical_scale · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Dilate Latent · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +128,7 @@ flowchart LR
 
 工作流标识 `LTXVSelectLatents`　·　菜单 `latent/video`
 
-```mermaid
-flowchart LR
-    N["LTXV Select Latents"]
-    A["samples · LATENT<br/>start_index · INT<br/>end_index · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Select Latents · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +143,7 @@ flowchart LR
 
 工作流标识 `LTXVSetVideoLatentNoiseMasks`　·　菜单 `latent/video`
 
-```mermaid
-flowchart LR
-    N["LTXV Set Video Latent Noise Masks"]
-    A["samples · LATENT<br/>masks · MASK"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Set Video Latent Noise Masks · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +157,7 @@ flowchart LR
 
 工作流标识 `APGGuider`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["APG Guider"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>cfg_scale · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 APG Guider · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -254,15 +176,7 @@ flowchart LR
 
 工作流标识 `DynamicConditioning`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["Dynamic Conditioning"]
-    A["model · MODEL<br/>power · FLOAT<br/>only_first_frame · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Dynamic Conditioning · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

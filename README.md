@@ -1,25 +1,20 @@
-# LTXVideo
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="LTX-Video · 用参考视频引导新片段的生成"></h1>
+
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/145-hdr-round-trip.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
 为 LTX-Video 组织视频引导、动态条件和采样流程。可以把参考片段作为 IC-LoRA 引导，也可以使用 FlowEdit 对现有内容做定向编辑。
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/145-hdr-round-trip.json)　·　[打包说明](PACKAGING.md)　·　[许可协议](LICENSE)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["准备参考视频"] --> B["加载视频引导权重"] --> C["为视频条件加入参考引导"] --> D["采样生成新片段"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![准备参考视频 → 加载视频引导权重 → 为视频条件加入参考引导 → 采样生成新片段](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **1.0.5**　·　**83** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install comfyui-ltxvideo-offline@1.0.5 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install comfyui-ltxvideo-offline@1.0.5 --mode local --no-deps --exit-
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -118,6 +113,10 @@ comfy node install comfyui-ltxvideo-offline@1.0.5 --mode local --no-deps --exit-
 | [🅛🅣🅧 Image to CPU](docs-cn/ports-09.md#node-81) | `ImageToCPU` | 1 / 0 | `IMAGE` |
 | [🅛🅣🅧 LTXV Normalizing Sampler](docs-cn/ports-09.md#node-82) | `LTXVNormalizingSampler` | 7 / 0 | `LATENT` |
 | [🅛🅣🅧 LTXV Set Audio Video Mask By Time](docs-cn/ports-09.md#node-83) | `LTXVSetAudioVideoMaskByTime` | 14 / 1 | `CONDITIONING` · `LATENT` · `FLOAT` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 

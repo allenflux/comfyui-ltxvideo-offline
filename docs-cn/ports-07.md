@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LTXFetaEnhance`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Feta Enhance"]
-    A["model · MODEL<br/>feta_weight · FLOAT"] -->|必填| N
-    B["attn_override · ATTN_OVERRIDE"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Feta Enhance · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +36,7 @@ flowchart LR
 
 工作流标识 `LTXFlowEditCFGGuider`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Flow Edit CFG Guider"]
-    A["model · MODEL<br/>source_pos · CONDITIONING<br/>source_neg · CONDITIONING<br/>target_pos · CONDITIONING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["GUIDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Flow Edit CFG Guider · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,15 +55,7 @@ flowchart LR
 
 工作流标识 `LTXFlowEditSampler`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Flow Edit Sampler"]
-    A["skip_steps · INT<br/>refine_steps · INT<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["SAMPLER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Flow Edit Sampler · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +70,7 @@ flowchart LR
 
 工作流标识 `LTXForwardModelSamplingPred`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Forward Model Pred"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Forward Model Pred · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +83,7 @@ flowchart LR
 
 工作流标识 `LTXReverseModelSamplingPred`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Reverse Model Pred"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Reverse Model Pred · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,17 +96,7 @@ flowchart LR
 
 工作流标识 `LTXRFForwardODESampler`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Rf-Inv Forward Sampler"]
-    A["gamma · FLOAT<br/>start_step · INT<br/>end_step · INT<br/>gamma_trend · COMBO"] -->|必填| N
-    B["seed · INT<br/>attn_bank · ATTN_BANK<br/>order · COMBO"] -->|可选| N
-    N -->|输出| Z["SAMPLER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Rf-Inv Forward Sampler · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -167,17 +115,7 @@ flowchart LR
 
 工作流标识 `LTXRFReverseODESampler`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["LTX Rf-Inv Reverse Sampler"]
-    A["model · MODEL<br/>latent_image · LATENT<br/>eta · FLOAT<br/>start_step · INT<br/>另有 1 项"] -->|必填| N
-    B["eta_trend · COMBO<br/>attn_inj · ATTN_INJ<br/>order · COMBO"] -->|可选| N
-    N -->|输出| Z["SAMPLER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Rf-Inv Reverse Sampler · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,15 +135,7 @@ flowchart LR
 
 工作流标识 `ModifyLTXModel`　·　菜单 `ltxtricks`
 
-```mermaid
-flowchart LR
-    N["Modify LTX Model"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Modify LTX Model · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,17 +148,7 @@ flowchart LR
 
 工作流标识 `LTXPerturbedAttention`　·　菜单 `ltxtricks/attn`
 
-```mermaid
-flowchart LR
-    N["LTX Apply Perturbed Attention"]
-    A["model · MODEL<br/>scale · FLOAT<br/>rescale · FLOAT<br/>cfg · FLOAT"] -->|必填| N
-    B["attn_override · ATTN_OVERRIDE"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Apply Perturbed Attention · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +165,7 @@ flowchart LR
 
 工作流标识 `LTXAttnOverride`　·　菜单 `ltxtricks/attn`
 
-```mermaid
-flowchart LR
-    N["LTX Attention Override"]
-    A["layers · STRING"] -->|必填| N
-    N -->|输出| Z["ATTN_OVERRIDE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LTX Attention Override · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

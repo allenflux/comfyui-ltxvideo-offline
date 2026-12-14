@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LowVRAMLatentUpscaleModelLoader`　·　菜单 `LTXV/loaders`
 
-```mermaid
-flowchart LR
-    N["Low VRAMLoad Latent Upscale Model"]
-    A["model_name · COMBO"] -->|必填| N
-    B["dependencies · *"] -->|可选| N
-    N -->|输出| Z["LATENT_UPSCALE_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Low VRAMLoad Latent Upscale Model · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +35,7 @@ flowchart LR
 
 工作流标识 `LowVRAMAudioVAELoader`　·　菜单 `LTXV/loaders`
 
-```mermaid
-flowchart LR
-    N["Low VRAM Audio VAE Loader"]
-    A["ckpt_name · COMBO"] -->|必填| N
-    B["dependencies · *"] -->|可选| N
-    N -->|输出| Z["audio_vae · VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Low VRAM Audio VAE Loader · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,17 +49,7 @@ flowchart LR
 
 工作流标识 `LowVRAMCheckpointLoader`　·　菜单 `LTXV/loaders`
 
-```mermaid
-flowchart LR
-    N["Low VRAM Checkpoint Loader"]
-    A["ckpt_name · COMBO"] -->|必填| N
-    B["dependencies · *"] -->|可选| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Low VRAM Checkpoint Loader · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,17 +65,7 @@ flowchart LR
 
 工作流标识 `LTXVLoadEXRSequence`　·　菜单 `Lightricks/HDR`
 
-```mermaid
-flowchart LR
-    N["LTXV Load EXR Sequence"]
-    A["path · STRING<br/>color_space · COMBO<br/>frame_rate · FLOAT"] -->|必填| N
-    B["frame_start · INT<br/>frame_cap · INT<br/>trim_to_8k1 · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>frame_rate · FLOAT<br/>width · INT<br/>height · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Load EXR Sequence · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,17 +88,7 @@ flowchart LR
 
 工作流标识 `LTXVSaveHLG`　·　菜单 `Lightricks/HDR`
 
-```mermaid
-flowchart LR
-    N["LTXV Save HLG"]
-    A["hdr_linear · IMAGE<br/>frame_rate · FLOAT<br/>filename_prefix · STRING"] -->|必填| N
-    B["linear_primaries · COMBO<br/>audio · AUDIO"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Save HLG · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,17 +106,7 @@ flowchart LR
 
 工作流标识 `LTXVHDRDecodePostprocess`　·　菜单 `Lightricks/HDR`
 
-```mermaid
-flowchart LR
-    N["LTXVHDR Decode Postprocess"]
-    A["image · IMAGE"] -->|必填| N
-    B["transfer · COMBO<br/>exposure · FLOAT<br/>save_exr · BOOLEAN<br/>exr_color_space · COMBO<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["tonemapped · IMAGE<br/>hdr_linear · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXVHDR Decode Postprocess · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +129,7 @@ flowchart LR
 
 工作流标识 `LTXVSDRToHDRWorkingSpace`　·　菜单 `Lightricks/HDR`
 
-```mermaid
-flowchart LR
-    N["LTXVSDR To HDR Working Space"]
-    A["image · IMAGE<br/>color_space · COMBO"] -->|必填| N
-    N -->|输出| Z["acescct · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXVSDR To HDR Working Space · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +143,7 @@ flowchart LR
 
 工作流标识 `LTXVVAEForceFloat32`　·　菜单 `Lightricks/HDR`
 
-```mermaid
-flowchart LR
-    N["LTXVVAE Force Float32"]
-    A["vae · VAE"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXVVAE Force Float32 · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,17 +156,7 @@ flowchart LR
 
 工作流标识 `LTXAddVideoICLoRAGuide`　·　菜单 `Lightricks/IC-LoRA`
 
-```mermaid
-flowchart LR
-    N["Add Video IC-LoRA Guide"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 8 项"] -->|必填| N
-    B["use_streaming · BOOLEAN<br/>tile_frames · INT"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Add Video IC-LoRA Guide · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,17 +184,7 @@ flowchart LR
 
 工作流标识 `LTXAddVideoICLoRAGuideAdvanced`　·　菜单 `Lightricks/IC-LoRA`
 
-```mermaid
-flowchart LR
-    N["Add Video IC-LoRA Guide Advanced"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>latent · LATENT<br/>另有 9 项"] -->|必填| N
-    B["attention_mask · MASK<br/>use_streaming · BOOLEAN<br/>tile_frames · INT"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Add Video IC-LoRA Guide Advanced · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

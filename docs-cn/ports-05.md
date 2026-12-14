@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LTXVGemmaCLIPModelLoader`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["Gemma 3 Model Loader"]
-    A["gemma_path · COMBO<br/>ltxv_path · COMBO<br/>max_length · INT"] -->|必填| N
-    N -->|输出| Z["clip · CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Gemma 3 Model Loader · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `LTXVGemmaEnhancePrompt`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["Gemma 3 Prompt Enhancer"]
-    A["clip · CLIP<br/>prompt · STRING<br/>system_prompt · STRING<br/>max_tokens · INT<br/>另有 1 项"] -->|必填| N
-    B["image · IMAGE<br/>seed · INT"] -->|可选| N
-    N -->|输出| Z["enhanced_prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Gemma 3 Prompt Enhancer · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +57,7 @@ flowchart LR
 
 工作流标识 `GuiderParameters`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["Guider Parameters"]
-    A["modality · COMBO<br/>cfg · FLOAT<br/>stg · FLOAT<br/>perturb_attn · BOOLEAN<br/>另有 4 项"] -->|必填| N
-    B["parameters · GUIDER_PARAMETERS"] -->|可选| N
-    N -->|输出| Z["GUIDER_PARAMETERS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Guider Parameters · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -106,15 +78,7 @@ flowchart LR
 
 工作流标识 `LTXQ8Patch`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXQ8Patch"]
-    A["model · MODEL<br/>use_fp8_attention · BOOLEAN<br/>quantization_preset · COMBO<br/>quantize_self_attn · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXQ8Patch · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +96,7 @@ flowchart LR
 
 工作流标识 `LTXVApplySTG`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXV Apply STG"]
-    A["model · MODEL<br/>block_indices · STRING"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Apply STG · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +110,7 @@ flowchart LR
 
 工作流标识 `LTXVLoadConditioning`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXV Load Conditioning"]
-    A["file_name · COMBO<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Load Conditioning · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,15 +124,7 @@ flowchart LR
 
 工作流标识 `LTXVPatcherVAE`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXV Patcher VAE"]
-    A["vae · VAE"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Patcher VAE · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,17 +137,7 @@ flowchart LR
 
 工作流标识 `LTXVPromptEnhancer`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXV Prompt Enhancer"]
-    A["prompt · STRING<br/>prompt_enhancer · LTXV_PROMPT_ENHANCER<br/>max_resulting_tokens · INT"] -->|必填| N
-    B["image_prompt · IMAGE"] -->|可选| N
-    N -->|输出| Z["str · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Prompt Enhancer · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,15 +153,7 @@ flowchart LR
 
 工作流标识 `LTXVPromptEnhancerLoader`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXV Prompt Enhancer Loader"]
-    A["llm_name · STRING<br/>image_captioner_name · STRING"] -->|必填| N
-    N -->|输出| Z["prompt_enhancer · LTXV_PROMPT_ENHANCER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Prompt Enhancer Loader · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +167,7 @@ flowchart LR
 
 工作流标识 `LTXVSaveConditioning`　·　菜单 `lightricks/LTXV`
 
-```mermaid
-flowchart LR
-    N["LTXV Save Conditioning"]
-    A["conditioning · CONDITIONING<br/>filename · STRING<br/>dtype · COMBO"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Save Conditioning · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

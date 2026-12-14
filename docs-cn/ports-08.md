@@ -1,4 +1,4 @@
-# ComfyUI-LTXVideo · 接线图册
+# LTX-Video · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LTXVGetTilingSizes`　·　菜单 `ltxvideo`
 
-```mermaid
-flowchart LR
-    N["Get Tiling Sizes"]
-    A["width · INT<br/>height · INT<br/>frame_count · INT<br/>tile_size · COMBO<br/>另有 2 项"] -->|必填| N
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["initial_canvas_width · INT<br/>initial_canvas_height · INT<br/>tile_width · INT<br/>tile_height · INT<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Get Tiling Sizes · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -61,15 +51,7 @@ flowchart LR
 
 工作流标识 `LTXFloatToInt`　·　菜单 `math/conversion`
 
-```mermaid
-flowchart LR
-    N["Float To Int"]
-    A["a · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Float To Int · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +64,7 @@ flowchart LR
 
 工作流标识 `LTXVMultiPromptProvider`　·　菜单 `prompt`
 
-```mermaid
-flowchart LR
-    N["LTXV Multi Prompt Provider"]
-    A["prompts · STRING<br/>clip · CLIP"] -->|必填| N
-    N -->|输出| Z["conditionings · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Multi Prompt Provider · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +78,7 @@ flowchart LR
 
 工作流标识 `MultiPromptProvider`　·　菜单 `prompt`
 
-```mermaid
-flowchart LR
-    N["Multi Prompt Provider"]
-    A["prompts · STRING<br/>clip · CLIP"] -->|必填| N
-    N -->|输出| Z["conditionings · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Multi Prompt Provider · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,17 +92,7 @@ flowchart LR
 
 工作流标识 `LTXVBaseSampler`　·　菜单 `sampling`
 
-```mermaid
-flowchart LR
-    N["LTXV Base Sampler"]
-    A["model · MODEL<br/>vae · VAE<br/>width · INT<br/>height · INT<br/>另有 5 项"] -->|必填| N
-    B["optional_cond_images · IMAGE<br/>optional_cond_indices · STRING<br/>strength · FLOAT<br/>crop · COMBO<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["denoised · LATENT<br/>positive · CONDITIONING<br/>negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Base Sampler · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -165,17 +121,7 @@ flowchart LR
 
 工作流标识 `LTXVExtendSampler`　·　菜单 `sampling`
 
-```mermaid
-flowchart LR
-    N["LTXV Extend Sampler"]
-    A["model · MODEL<br/>vae · VAE<br/>latents · LATENT<br/>num_new_frames · INT<br/>另有 6 项"] -->|必填| N
-    B["optional_guiding_latents · LATENT<br/>optional_cond_images · IMAGE<br/>optional_cond_indices · STRING<br/>cond_image_strength · FLOAT"] -->|可选| N
-    N -->|输出| Z["denoised_video · LATENT<br/>positive · CONDITIONING<br/>negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Extend Sampler · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,17 +149,7 @@ flowchart LR
 
 工作流标识 `LTXVInContextSampler`　·　菜单 `sampling`
 
-```mermaid
-flowchart LR
-    N["LTXV In Context Sampler"]
-    A["vae · VAE<br/>guider · GUIDER<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>另有 2 项"] -->|必填| N
-    B["optional_cond_images · IMAGE<br/>num_frames · INT"] -->|可选| N
-    N -->|输出| Z["denoised_video · LATENT<br/>positive · CONDITIONING<br/>negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV In Context Sampler · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,17 +171,7 @@ flowchart LR
 
 工作流标识 `LTXVLoopingSampler`　·　菜单 `sampling`
 
-```mermaid
-flowchart LR
-    N["LTXV Looping Sampler"]
-    A["model · MODEL<br/>vae · VAE<br/>noise · NOISE<br/>sampler · SAMPLER<br/>另有 11 项"] -->|必填| N
-    B["optional_cond_images · IMAGE<br/>optional_guiding_latents · LATENT<br/>adain_factor · FLOAT<br/>optional_positive_conditionings · CONDITIONING<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["denoised_output · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Looping Sampler · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -281,17 +207,7 @@ flowchart LR
 
 工作流标识 `LTXVTiledSampler`　·　菜单 `sampling`
 
-```mermaid
-flowchart LR
-    N["LTXV Tiled Sampler"]
-    A["model · MODEL<br/>vae · VAE<br/>noise · NOISE<br/>sampler · SAMPLER<br/>另有 9 项"] -->|必填| N
-    B["optional_cond_images · IMAGE<br/>optional_cond_indices · STRING<br/>images_cond_strengths · STRING"] -->|可选| N
-    N -->|输出| Z["output · LATENT<br/>denoised_output · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 LTXV Tiled Sampler · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -320,17 +236,7 @@ flowchart LR
 
 工作流标识 `LTXVTiledFusionSampler`　·　菜单 `sampling`
 
-```mermaid
-flowchart LR
-    N["Tiled Fusion Sampler"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>latents · LATENT<br/>另有 10 项"] -->|必填| N
-    B["vae · VAE<br/>canvas_device · COMBO"] -->|可选| N
-    N -->|输出| Z["output · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🅛🅣🅧 Tiled Fusion Sampler · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
